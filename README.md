@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة psychro_table للغة APL
 
 مكتبة psychro_table للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `psychro_table`.
